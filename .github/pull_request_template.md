@@ -1,0 +1,48 @@
+## Jira Ticket
+
+* [PPSC-XXXX](https://armis-security.atlassian.net/browse/PPSC-XXXX)
+
+## Type of Change
+- [ ] Bug fix (non-breaking change which fixes an issue)
+- [ ] New feature (non-breaking change which adds functionality)
+- [ ] Breaking change (fix or feature that would cause existing functionality to not work as expected)
+- [ ] Documentation update
+- [ ] Refactoring (no functional changes)
+- [ ] Performance improvement
+
+## Problem
+
+<!-- What problem does this PR solve? Why is this change needed? -->
+
+## Solution
+
+<!-- How does this PR solve the problem? What approach did you take? -->
+
+## Testing
+
+### Automated Tests
+- [ ] Unit tests added/updated
+- [ ] Integration tests added/updated
+- [ ] All tests passing locally
+
+### Manual Testing
+<!-- How did you verify this works? Steps to reproduce -->
+
+## Reviewer Notes
+
+<!-- Anything specific reviewers should focus on? -->
+<!-- Any trade-offs, technical debt, or follow-up work? -->
+
+## Checklist
+- [ ] Code follows project style guidelines (black, isort, ruff)
+- [ ] Pre-commit hooks pass
+- [ ] Self-review performed
+- [ ] Documentation updated (if needed)
+- [ ] Breaking changes documented (if applicable)
+- [ ] No new warnings generated
+- [ ] Logging added for key operations and error paths (if applicable)
+- [ ] CloudWatch metrics added for monitoring critical flows (if applicable)
+
+## Screenshots (if applicable)
+
+<!-- Add screenshots to help explain visual changes -->
