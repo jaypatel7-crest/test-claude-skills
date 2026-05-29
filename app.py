@@ -1,1 +1,6 @@
-def hello():\n    return 'world'
+def hello():
+    return "world"
+
+
+def greet_good_night():
+    return "Good night!"
