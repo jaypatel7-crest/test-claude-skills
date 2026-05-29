@@ -4,3 +4,7 @@ def hello():
 
 def greet_good_night():
     return "Good night!"
+
+
+def greet_good_afternoon():
+    return "Good afternoon!"
